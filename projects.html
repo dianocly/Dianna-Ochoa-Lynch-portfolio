@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Explore Dianna Lynch’s engineering projects, from Atlas actuator components and tendon-driven robotic fingers to MIT 2.007 and FIRST competition robots.">
     <title>Projects – Dianna Lynch</title>
-    <link rel="stylesheet" href="styles.css?v=20261105-mobile">
+    <link rel="stylesheet" href="styles.css?v=20261204-portfolio">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -28,15 +28,20 @@
                     </a>
                 </li>
                 <li>
+                    <a class="nav-link" href="projects.html#job-experience">Job Experience</a>
+                    <div class="nav-sub">
+                        <a href="projects.html#boston-dynamics">Boston Dynamics – Atlas Actuation</a>
+                    </div>
+                </li>
+                <li>
                     <a class="nav-link active" aria-current="page" href="projects.html">
                         <span class="icon">🛠️</span><span>Projects</span>
                     </a>
                     <div class="nav-sub">
-                        <a href="projects.html#boston-dynamics">Boston Dynamics – Atlas Actuation</a>
+                        <a href="projects.html#yo-friendly-neighborhood">Yo-Friendly Neighborhood – MIT 2.008</a>
                         <a href="projects.html#sebastian">Sebastian – MIT 2.007</a>
                         <a href="projects.html#finger">Teleoperated Robotic Hand</a>
                         <a href="projects.html#cadenza">Cadenza – FRC 2024</a>
-                        <a href="projects.html#exoskeleton">Firefighting Exoskeleton</a>
                         <a href="projects.html#aegaeon">Aegaeon – FRC 2023</a>
                         <a href="projects.html#glacier">Glacier – FTC PowerPlay</a>
                         <a href="projects.html#early-work">Early Work</a>
@@ -57,28 +62,30 @@
 
     <main id="main-content" class="main">
         <header>
-            <div class="page-kicker">Projects</div>
+            <div class="page-kicker">Experience and Projects</div>
             <h1 class="page-title">Engineering work</h1>
             <p class="page-subtitle">
                 Engineering work in actuator design and manufacturing at Boston Dynamics, tendon-driven robotics
-                research at MIT CSAIL, and competition robotics — including Sebastian, Cadenza, Aegaeon, and Glacier.
+                research at MIT CSAIL, production tooling in MIT 2.008, and competition robotics.
             </p>
         </header>
 
         <details class="project-jump">
-            <summary>Jump to a project</summary>
+            <summary>Jump to experience or a project</summary>
             <ul>
                 <li><a href="projects.html#boston-dynamics">Boston Dynamics – Atlas Actuation</a></li>
+                <li><a href="projects.html#yo-friendly-neighborhood">Yo-Friendly Neighborhood – MIT 2.008</a></li>
                 <li><a href="projects.html#sebastian">Sebastian – MIT 2.007</a></li>
                 <li><a href="projects.html#finger">Teleoperated Robotic Hand</a></li>
                 <li><a href="projects.html#cadenza">Cadenza – FRC 2024</a></li>
-                <li><a href="projects.html#exoskeleton">Firefighting Exoskeleton</a></li>
                 <li><a href="projects.html#aegaeon">Aegaeon – FRC 2023</a></li>
                 <li><a href="projects.html#glacier">Glacier – FTC PowerPlay</a></li>
                 <li><a href="projects.html#early-work">Early Work</a></li>
             </ul>
         </details>
 
+
+        <h2 id="job-experience" class="work-group-title">Job Experience</h2>
 
         <!-- BOSTON DYNAMICS – ATLAS ACTUATION -->
         <section id="boston-dynamics" class="project-section">
@@ -96,6 +103,100 @@
                         <li>Designed and fabricated an actuator cross-sectional model for internal demonstrations and technical instruction</li>
                     </ul></div>
                 <img class="experience-project-photo spot-photo" src="images/experience/dianna-spot.webp" alt="Dianna beside Spot outdoors" loading="lazy" decoding="async">
+            </div>
+        </section>
+
+        <h2 id="projects" class="work-group-title">Projects</h2>
+
+        <section id="yo-friendly-neighborhood" class="project-section">
+            <div class="project-header">
+                <h2>Yo-Friendly Neighborhood – MIT 2.008 Yo-Yo</h2>
+                <span class="meta">Design and Manufacturing II · Fall 2026</span>
+            </div>
+            <div class="project-body">
+                <div>
+                    <h3>Project details and my role</h3>
+                    <ul>
+                        <li><strong>Deliverable:</strong> In a team of 6, produce 50 functional yo-yos within a $250 team budget on external materials. Each design needed at least two injection-molded parts joined by a press fit without adhesive, at least one thermoformed part, and a fit that survives a four-foot drop - as tested by 10 randomly sampled yo-yos at the end of the semester. Design is open ended.</li>
+                        <li><strong>The product.</strong> We made two Spider-Man-inspired yo-yo designs using shared architecture and molds differentiated by colors and graphics. We produced 100 yo-yos, and all 10 randomly selected yo-yos passed the four-foot drop test.
+                            <ul>
+                                <li>Each half used an injection-molded polypropylene housing, graphics plate, and webbed outer ring, as well as a clear thermoformed cover. The ring presses onto the housing and captures the cover over the graphics plate.</li>
+                            </ul>
+                        </li>
+                        <li><strong>My role.</strong> I owned the nominal Fusion 360 assembly, tolerance stack-up, and press-fit analysis. I designed and built the thermoforming fixture, machined the shoulder bolts, and helped machine the housing molds. I ran CNC programs prepared by teammates, tuned the injection molder and thermoformer, shared CMM inspection, and wrote the MATLAB scripts for statistical analysis and data communication.</li>
+                    </ul>
+                    <h3>Nominal Design and Press-fit analysis</h3>
+                    <ul>
+                        <li>We began by creating several sets of design concepts, generating a list of 23 possible yo-yo design concepts before narrowing to 1 final concept</li>
+                        <li>From that concept I drafted initial architecture and aesthetic design sketches to use as a launching off point. I followed those sketches with detailed parametric CAD driven by the outer profile, press-fit diameter, and available thermoform size.
+                            <ul>
+                                <li>Designed to eliminate undercuts, provide uniform wall thickness, and allow for easy gate and ejector pin locations which created easy release and minimized aesthetic deformities, such as ejector pin and shrinkage marks.</li>
+                            </ul>
+                        </li>
+                        <li>Outer diameter requirement was determined by thermoform capture architecture and available thermoform die cutters, with the largest size at 2⅜".
+                            <ul>
+                                <li>This spec set the press fit diameter at 2.4" nominal with additional clearance for the thermoform plate when using a 2 5/16" die cutter.</li>
+                                <li>I used Shigley's shrink- and press-fit equations to size the ring ID. Course guidance and previous teams' experience pointed to 0.020-0.030" of diametral interference, so I set the nominal at 0.030". Over a 0.143" engagement length, the model predicts about 53 lbf of pullout force at 0.030" and about 35 lbf at 0.020". I used these modeled values as a sanity check that the range would hold firmly while staying practical to assemble.
+                                    <ul>
+                                        <li>Initially modeled with a 2° mating taper at the interference fit, but this spec was dropped due to unnecessary machining complexity.</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h3>Mold Design and Iterations</h3>
+                    <ul>
+                        <li><strong>Shrinkage:</strong> To account for injection molding shrinkage, I contacted the polypropylene supplier to get the initial shrinkage spec at 1.7-2.0%; paired with my teammates' Fusion 360 shrinkage simulations we started with a 1.7% allowance for the housing and ring as well as a 2% shrinkage allowance for the graphics plate.</li>
+                        <li><strong>Production:</strong> My teammates produced CAM for these molds, and oversaw running the operations for the ring and graphics plate molds. I worked with a teammate to run the housing machining.</li>
+                        <li>Using these molds, I used an Arburg injection molding machine to run initial samples, tuning shot size, injection pressure, holding pressure, and cooling time parameters to allow for consistent production. I recorded the settings in our shared manufacturing spreadsheet.
+                            <ul>
+                                <li>I measured early parts at an average of 0.011” interference by calipers over a 15 part sample size of both housings and rings. These parts resulted in separation during drop tests.</li>
+                                <li>Using this information we modified the existing housing mold to increase the OD by 0.010 in, then characterized the revised fit with CMM measurements.</li>
+                            </ul>
+                        </li>
+                        <li>I also designed the thermoform mold, printed out of SLA, which I wet-sanded for a clear cover plate. In addition I tuned heating time, forming time, and cooling time parameters on the thermoformer and designed a holding fixture for concentricity during die cutting operation.</li>
+                    </ul>
+                    <h3>Ring Mold Iterations</h3>
+                    <ul>
+                        <li><strong>After designing the nominal ring, two teammates were responsible for refining design details and mold fabrication. However I helped consult on injection molding strategies to produce desired aesthetics.</strong></li>
+                        <li>We determined we wanted to include a webbed pattern on the ring of our yo-yos to match the Spider-Man aesthetic, as a part of this we wanted to include sweeping webbing curves on the 18° drafted outside edge of the ring.
+                            <ul>
+                                <li>Initially my teammates ruled out the idea due to creating an overhang, however I proposed a stair step design that allowed the webbing detail to extend directly out parallel with the mold to allow for easy release.</li>
+                            </ul>
+                        </li>
+                        <li>During production of the ring, I noticed a small amount of flash on the inside edge where the two molds met. (see diagram)
+                            <ul>
+                                <li>This flash could not be tuned out using parameters. I determined that an unaccounted for tolerance stackup caused the two mating cylinders which determined the top and inside diameter of the non-interference part of the ring caused one side to come in contact and deform while the other left a small gap which allowed plastic in.</li>
+                                <li>Based on this observation I proposed a new mold design which used a drafted mating feature to self locate this circle and prevent misalignment, as well as giving a pocket between the inner parallel mating surface, so that vertical alignment was solely done on the outer mating surface of the molds, preventing flash towards the OD of the ring.
+                                    <ul>
+                                        <li>This fix was not implemented due to time constraints.</li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h3>Statistical analysis and production results</h3>
+                    <ul>
+                        <li>After completing mold design and parameter tuning, I and several of my teammates measured 100 rings and 33 housings using a CMM to determine the interference spec. I wrote MATLAB code to calculate the interference for every possible body–ring pairing within each colorway, fit a normal distribution to each production, and create confidence intervals for the mean fits.</li>
+                        <li>The estimated mean interference was <strong>0.02697 in for Peter Parker</strong> and <strong>0.02724 in for Miles Morales</strong>. The red rings had about twice the dimensional spread of the black rings. With equal weight given to each colorway, <strong>94.8%</strong> of modeled pairings fell within the 0.020–0.030 in fit window established through analysis and drop trials.
+                            <ul>
+                                <li>The difference between the initial 0.011 in caliper measurement plus the 0.010 in diametral increase and the roughly 0.027 in mean measured on the CMM may partly reflect lower measurement accuracy with calipers and deformation caused by caliper contact force.</li>
+                                <li>Using these figures as statistical backing we went into production.</li>
+                            </ul>
+                        </li>
+                        <li>We finished <strong>100 yo-yos</strong>, 50 of each version for a total of 200 of each part. Every yo-yo sampled for the four-foot drop test passed.</li>
+                    </ul>
+                    <h3>Team project documentation</h3>
+                    <ol class="project-documents">
+                        <li><a aria-disabled="true">Design Review (PDF)</a></li>
+                        <li><a aria-disabled="true">Manufacturing Review (PDF)</a></li>
+                        <li><a aria-disabled="true">Manufacturing Spreadsheet (PDF)</a></li>
+                    </ol>
+                </div>
+                <div class="project-gallery">
+                    <img src="images/yo-friendly-neighborhood/finished-yoyos.jpg" alt="The finished Peter Parker and Miles Morales yo-yos" loading="lazy" decoding="async">
+                    <!-- Add CAD, tooling, and MATLAB figures here as they become available. -->
+                </div>
             </div>
         </section>
 
@@ -483,96 +584,6 @@
             </div>
         </section>
 
-        <!-- 3. EXOSKELETON -->
-        <section id="exoskeleton" class="project-section">
-            <div class="project-header">
-                <h2>Firefighting Exoskeleton Arm (Conceptual Design)</h2>
-                <span class="meta">MITES Applied Mathematics Final Project · dielectric-elastomer powered augmentation suit</span>
-            </div>
-            <div class="project-body">
-                <div>
-                    <h3>Project details and requirements</h3>
-                    <ul>
-                        <li>
-                            Conceptually design an upper-limb exoskeleton augmentation suit for firefighters that
-                            reduces fatigue and increases strength during demanding tasks in structural fire environments.
-                        </li>
-                        <li>
-                            Project scope was <strong>analytical and conceptual only</strong>:
-                            the system was modeled in Inventor and MATLAB and was not physically fabricated or tested.
-                        </li>
-                        <li>Heat resistance: operate up to ~90 °C with safety margin.</li>
-                        <li>Flexibility and dexterity: preserve a wide range of motion so standard firefighting techniques remain possible.</li>
-                        <li>Weight and ergonomics: minimize added burden on the firefighter’s shoulders, back, and arms.</li>
-                        <li>Water and chemical resistance: withstand exposure to water, foam, and chemicals common in firefighting environments.</li>
-                        <li>
-                            Compatibility with existing PPE: integrate under turnout gear and SCBA without interfering with
-                            donning, doffing, or access to existing tools.
-                        </li>
-                        <li>Cost-effectiveness: pursue a concept that could be manufactured without exotic, cost-prohibitive components.</li>
-                    </ul>
-
-                    <h3>Process and iterations</h3>
-
-                    <p><strong>Project context and scope</strong></p>
-                    <ul>
-                        <li>
-                            Completed as the final project for the MITES Semester Applied Mathematics course, focusing on
-                            modeling a human-assist system with realistic constraints using mathematical tools rather than
-                            building hardware.
-                        </li>
-                        <li>
-                            Framed the work around: (1) defining engineering design criteria, (2) proposing a dielectric
-                            elastomer “muscle” architecture, and (3) evaluating behavior through MATLAB models informed by Inventor geometry.
-                        </li>
-                    </ul>
-
-                    <p><strong>Design criteria via firefighter interview</strong></p>
-                    <ul>
-                        <li>
-                            Consulted with a member of the North Carolina White Cross Fire Department to establish concrete
-                            criteria for safety, ergonomics, and integration into real fireground operations.
-                        </li>
-                        <li>
-                            Translated qualitative needs (comfort, mobility, survivability under heat, compatibility with
-                            gear) into quantitative design constraints on temperature, range of motion, added mass, and
-                            allowed bulk under PPE.
-                        </li>
-                    </ul>
-
-                    <p><strong>Artificial muscle concept using dielectric elastomers</strong></p>
-                    <ul>
-                        <li>
-                            Selected VHB 4910 as the dielectric elastomer, sandwiched between carbon-grease electrodes to
-                            form artificial “muscle fibers” that expand and contract under applied voltage and can tolerate
-                            elevated temperatures.
-                        </li>
-                        <li>
-                            Conceptualized multi-layer “muscle bundles” encapsulated in fire-resistant textiles and
-                            positioned along major upper-arm and forearm muscle groups so actuation directions align with
-                            natural joint motion.
-                        </li>
-                        <li>
-                            Mapped actuator locations and orientations to human anatomy to support lifting, bracing,
-                            and tool-handling motions without fighting the firefighter’s natural movement.
-                        </li>
-                    </ul>
-
-                </div>
-
-                <div class="project-gallery">
-                    <img loading="lazy" decoding="async" src="images/Exoskeleton_Concept_Sketch.png"
-                         alt="Concept sketch of the firefighting exoskeleton">
-                    <img loading="lazy" decoding="async" src="images/Exoskeleton_Elastomer_Research_Image.png"
-                         alt="Dielectric elastomer research illustration">
-                    <img loading="lazy" decoding="async" src="images/Exoskeleton_final_a.jpg"
-                         alt="Firefighting exoskeleton CAD rendering">
-                    <img loading="lazy" decoding="async" src="images/Exoskeleton_final_b.jpg"
-                         alt="Alternate view of exoskeleton CAD model">
-                </div>
-            </div>
-        </section>
-
         <!-- 4. AEGAEON – FRC 2023 -->
         <section id="aegaeon" class="project-section">
             <div class="project-header">
@@ -786,55 +797,144 @@
             </div>
         </section>
 
-        <!-- 6. EARLY WORK -->
-        <section id="early-work" class="project-section">
-            <div class="project-header">
-                <h2>Early Engineering Work – Bike Repair Waystation</h2>
-                <span class="meta">Self-taught CAD · community infrastructure design</span>
-            </div>
-            <div class="project-body">
-                <div>
-                    <h3>Project details and requirements</h3>
-                    <ul>
-                        <li>Design a public bicycle repair waystation for a local neighborhood association.</li>
-                        <li>Meet city codes and accessibility standards while fitting within a constrained site.</li>
-                        <li>Provide basic tools, a pump, and secure anchoring for long-term outdoor use.</li>
-                    </ul>
+        <section id="early-work" aria-labelledby="early-work-heading">
+            <h2 id="early-work-heading" class="work-group-title">Early Work</h2>
 
-                    <h3>Process</h3>
-                    <ul>
-                        <li>Self-taught CAD in SketchUp and Fusion 360 to create 3D models and presentation drawings.</li>
-                        <li>Submitted the design to a civil engineering contest, receiving first place.</li>
-                        <li>Appointed lead designer as the project moved toward real implementation:
-                            <ul>
-                                <li>Worked with city staff to confirm code compliance and safety.</li>
-                                <li>Helped draft grant applications and supporting documentation for funding.</li>
-                            </ul>
-                        </li>
-                    </ul>
-
-                    <h3>What I learned</h3>
-                    <ul>
-                        <li>How early design decisions affect permitting, budgets, and stakeholder buy-in.</li>
-                        <li>The value of clear visuals and CAD models when presenting to non-engineers.</li>
-                        <li>That even small community infrastructure projects demand careful attention to user experience and maintainability.</li>
-                    </ul>
+            <!-- 3. EXOSKELETON -->
+            <section id="exoskeleton" class="project-section">
+                <div class="project-header">
+                    <h3>Firefighting Exoskeleton Arm (Conceptual Design)</h3>
+                    <span class="meta">MITES Applied Mathematics Final Project · dielectric-elastomer powered augmentation suit</span>
                 </div>
+                <div class="project-body">
+                    <div>
+                        <h4>Project details and requirements</h4>
+                        <ul>
+                            <li>
+                                Conceptually design an upper-limb exoskeleton augmentation suit for firefighters that
+                                reduces fatigue and increases strength during demanding tasks in structural fire environments.
+                            </li>
+                            <li>
+                                Project scope was <strong>analytical and conceptual only</strong>:
+                                the system was modeled in Inventor and MATLAB and was not physically fabricated or tested.
+                            </li>
+                            <li>Heat resistance: operate up to ~90 °C with safety margin.</li>
+                            <li>Flexibility and dexterity: preserve a wide range of motion so standard firefighting techniques remain possible.</li>
+                            <li>Weight and ergonomics: minimize added burden on the firefighter’s shoulders, back, and arms.</li>
+                            <li>Water and chemical resistance: withstand exposure to water, foam, and chemicals common in firefighting environments.</li>
+                            <li>
+                                Compatibility with existing PPE: integrate under turnout gear and SCBA without interfering with
+                                donning, doffing, or access to existing tools.
+                            </li>
+                            <li>Cost-effectiveness: pursue a concept that could be manufactured without exotic, cost-prohibitive components.</li>
+                        </ul>
 
-                <div class="project-gallery">
-                    <img loading="lazy" decoding="async" src="images/Bike_Repair_station_Cover_image.png"
-                         alt="Concept render of community bike repair station">
-                    <img loading="lazy" decoding="async" src="images/Bike_Repair_station_dimensions.png"
-                         alt="Dimensioned drawing of bike repair station concept">
+                        <h4>Process and iterations</h4>
+
+                        <p><strong>Project context and scope</strong></p>
+                        <ul>
+                            <li>
+                                Completed as the final project for the MITES Semester Applied Mathematics course, focusing on
+                                modeling a human-assist system with realistic constraints using mathematical tools rather than
+                                building hardware.
+                            </li>
+                            <li>
+                                Framed the work around: (1) defining engineering design criteria, (2) proposing a dielectric
+                                elastomer “muscle” architecture, and (3) evaluating behavior through MATLAB models informed by Inventor geometry.
+                            </li>
+                        </ul>
+
+                        <p><strong>Design criteria via firefighter interview</strong></p>
+                        <ul>
+                            <li>
+                                Consulted with a member of the North Carolina White Cross Fire Department to establish concrete
+                                criteria for safety, ergonomics, and integration into real fireground operations.
+                            </li>
+                            <li>
+                                Translated qualitative needs (comfort, mobility, survivability under heat, compatibility with
+                                gear) into quantitative design constraints on temperature, range of motion, added mass, and
+                                allowed bulk under PPE.
+                            </li>
+                        </ul>
+
+                        <p><strong>Artificial muscle concept using dielectric elastomers</strong></p>
+                        <ul>
+                            <li>
+                                Selected VHB 4910 as the dielectric elastomer, sandwiched between carbon-grease electrodes to
+                                form artificial “muscle fibers” that expand and contract under applied voltage and can tolerate
+                                elevated temperatures.
+                            </li>
+                            <li>
+                                Conceptualized multi-layer “muscle bundles” encapsulated in fire-resistant textiles and
+                                positioned along major upper-arm and forearm muscle groups so actuation directions align with
+                                natural joint motion.
+                            </li>
+                            <li>
+                                Mapped actuator locations and orientations to human anatomy to support lifting, bracing,
+                                and tool-handling motions without fighting the firefighter’s natural movement.
+                            </li>
+                        </ul>
+
+                    </div>
+
+                    <div class="project-gallery">
+                        <img loading="lazy" decoding="async" src="images/Exoskeleton_Concept_Sketch.png"
+                             alt="Concept sketch of the firefighting exoskeleton">
+                        <img loading="lazy" decoding="async" src="images/Exoskeleton_Elastomer_Research_Image.png"
+                             alt="Dielectric elastomer research illustration">
+                        <img loading="lazy" decoding="async" src="images/Exoskeleton_final_a.jpg"
+                             alt="Firefighting exoskeleton CAD rendering">
+                        <img loading="lazy" decoding="async" src="images/Exoskeleton_final_b.jpg"
+                             alt="Alternate view of exoskeleton CAD model">
+                    </div>
                 </div>
-            </div>
+            </section>
+
+            <section id="bike-repair-waystation" class="project-section">
+                <div class="project-header">
+                    <h3>Early Engineering Work – Bike Repair Waystation</h3>
+                    <span class="meta">Self-taught CAD · community infrastructure design</span>
+                </div>
+                <div class="project-body">
+                    <div>
+                        <h4>Project details and requirements</h4>
+                        <ul>
+                            <li>Design a public bicycle repair waystation for a local neighborhood association.</li>
+                            <li>Meet city codes and accessibility standards while fitting within a constrained site.</li>
+                            <li>Provide basic tools, a pump, and secure anchoring for long-term outdoor use.</li>
+                        </ul>
+
+                        <h4>Process</h4>
+                        <ul>
+                            <li>Self-taught CAD in SketchUp and Fusion 360 to create 3D models and presentation drawings.</li>
+                            <li>Submitted the design to a civil engineering contest, receiving first place.</li>
+                            <li>Appointed lead designer as the project moved toward real implementation:
+                                <ul>
+                                    <li>Worked with city staff to confirm code compliance and safety.</li>
+                                    <li>Helped draft grant applications and supporting documentation for funding.</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <h4>What I learned</h4>
+                        <ul>
+                            <li>How early design decisions affect permitting, budgets, and stakeholder buy-in.</li>
+                            <li>The value of clear visuals and CAD models when presenting to non-engineers.</li>
+                            <li>That even small community infrastructure projects demand careful attention to user experience and maintainability.</li>
+                        </ul>
+                    </div>
+
+                    <div class="project-gallery">
+                        <img loading="lazy" decoding="async" src="images/Bike_Repair_station_Cover_image.png"
+                             alt="Concept render of community bike repair station">
+                        <img loading="lazy" decoding="async" src="images/Bike_Repair_station_dimensions.png"
+                             alt="Dimensioned drawing of bike repair station concept">
+                    </div>
+                </div>
+            </section>
         </section>
     </main>
 </div>
-<script src="mobile-projects.js?v=20261105-telehand" defer></script>
+<script src="mobile-projects.js?v=20261204-portfolio" defer></script>
 </body>
 </html>
-
-
-
-
