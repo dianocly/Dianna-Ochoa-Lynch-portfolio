@@ -377,11 +377,40 @@ a:hover {
 }
 
 #yo-friendly-neighborhood .project-gallery {
+    grid-template-columns: minmax(0, 1fr);
     align-content: start;
 }
 
-#yo-friendly-neighborhood .project-gallery img:only-child {
-    grid-column: 1 / -1;
+.yoyo-figure {
+    margin: 0;
+    min-width: 0;
+}
+
+.yoyo-figure-crop {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    aspect-ratio: var(--crop-width) / var(--crop-height);
+    background: white;
+}
+
+.yoyo-figure .yoyo-figure-crop img {
+    position: absolute;
+    left: calc(-100% * var(--crop-x) / var(--crop-width));
+    top: calc(-100% * var(--crop-y) / var(--crop-height));
+    width: calc(96000% / var(--crop-width));
+    height: auto;
+    max-width: none;
+    max-height: none;
+    border: 0;
+    border-radius: 0;
+}
+
+.yoyo-figure figcaption {
+    margin-top: 5px;
+    color: var(--text-muted);
+    font-size: 13px;
 }
 
 .project-documents {

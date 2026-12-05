@@ -3,7 +3,10 @@
 (() => {
     const mobile = window.matchMedia('(max-width: 880px)');
     const plans = {
-        'yo-friendly-neighborhood': [[null, [0]]],
+        'yo-friendly-neighborhood': [
+            [null, [0]], ['Nominal Design', [1]], ['Mold Design', [2, 3, 4]],
+            ['Ring Mold', [5]], ['Statistical analysis', [6, 7]], ['Team project documentation', [8, 9]]
+        ],
         sebastian: [[null, [0]], ['Acrylic prototype', [1]], ['Metal assembly', [2]], ['Second redesign', [3]], ['Field testing', [5, 4]], ['Competition performance', [6]]],
         finger: [[null, [11]], ['Prototype 1', [0]], ['Prototype 2', [1, 2]], ['Prototype 3', [3, 4]], ['Prototype 4', [5]], ['Capstan gearbox', [6, 7, 8]], ['Further development', [9, 10]]],
         cadenza: [[null, [2]], ['System-level goals', [0, 1]], ['Refinement and on-robot', [3]], ['Arm and intake arm rebuild', [5]], ['Spare strategy', [4, 6]], ['What I learned', [7, 8, 9]]],
@@ -51,7 +54,11 @@
             const prose = body?.firstElementChild;
             const gallery = body?.querySelector('.project-gallery');
             if (!prose || !gallery) continue;
-            const photos = [...gallery.querySelectorAll('img')].map(img => img.parentElement.tagName === 'A' ? img.parentElement : img);
+            const photos = [...gallery.querySelectorAll('img')].map(img => {
+                const figure = img.closest('.yoyo-figure');
+                if (figure) return figure;
+                return img.parentElement.tagName === 'A' ? img.parentElement : img;
+            });
             plan.forEach(([heading, indices]) => groupAt(prose, heading, indices.map(i => photos[i]).filter(Boolean)));
             // Hide only emptied galleries, so an unmatched future image remains visible.
             if (!gallery.querySelector('img')) {
